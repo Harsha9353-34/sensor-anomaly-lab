@@ -1,0 +1,9 @@
+*.csv
+__pycache__/
+.venv/
+*.egg-info/
+build/
+dist/
+.streamlit/*
+!.streamlit/config.toml
+.env

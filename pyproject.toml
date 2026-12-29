@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sensor-anomaly-lab"
+version = "0.2.0"
+description = "Offline Isolation Forest review for timestamped sensor CSVs"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "scikit-learn>=1.4"]
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.59", "altair>=5"]
+
+[project.scripts]
+sensorlab = "sensorlab.__main__:main"
+
+[tool.setuptools]
+packages = ["sensorlab"]
